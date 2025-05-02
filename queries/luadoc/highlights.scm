@@ -72,9 +72,13 @@
   "self"
 ] @variable.builtin @nospell
 
+(type) @type
+
+(type_identifier) @type
+
 ; Macros
 (alias_annotation
-  (identifier) @function.macro @nospell)
+  (type_identifier) @function.macro @nospell)
 
 ; Parameters
 (param_annotation
@@ -110,20 +114,12 @@
 
 (builtin_type) @type.builtin @nospell
 
-(class_annotation
-  (identifier) @type @nospell)
-
-(enum_annotation
-  (identifier) @type @nospell)
-
 ((array_type
   [
     "["
     "]"
   ] @type)
   (#set! priority 105))
-
-(type) @type
 
 ; Operators
 [
